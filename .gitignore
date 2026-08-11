@@ -1,0 +1,29 @@
+# Dependencies and build artifacts
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.idea
+/.vscode
+/.env
+/.env.local
+/.env.*.local
+Homestead.yaml
+Homestead.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env.backup
+/public/hot
+/public/mix-manifest.json
+/public/build
+
+# Mac
+.DS_Store
+
+# Composer
+composer.phar
+
+# cPanel
+.sftp-config.json
+
